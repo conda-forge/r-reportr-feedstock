@@ -3,7 +3,7 @@
 
 package:
   name: r-reportr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d4e60fd4fb042df365e4423dfcf8639721fec9272c77ec6b3263749fbbcfb7ef
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
